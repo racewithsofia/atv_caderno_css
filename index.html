@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CASCATA, ESPECIFICIDADE, COMBINADORES, BOX MODEL e DISPLAY</title>
+   
+</head>
+<body>
+   
+    <header>
+        
+        <h1 id="titulo-principal">CASCATA, ESPECIFICIDADE, COMBINADORES, BOX MODEL e DISPLAY</h1>
+
+    </header>
+    
+    <main>
+
+    <section class="questões">
+        
+        <h2>Questões</h2>
+
+        <div>
+        <ul>
+
+            <h3>Como funciona a regra da cascata no CSS?</h3>
+            <li>A cascata é o modo como o navegador decide qual regra de CSS aplicar quando há várias regras possíveis para o mesmo elemento.</p>
+            
+            <h3>O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id?</h3>
+            <li>A especificidade define qual seletor tem mais “peso” na hora de aplicar o estilo. Ordem de força: id > classe > tag.</li>
+            
+            <h3>Explique a combinação de seletores, mostrando a combinação com espaço .primeiro h1, a combinação de filho .primeira > h1, a combinação de soma .primeira h1 + h1.</h3>
+            <li>Espaço (descendente): .primeiro h1 → seleciona todos os h1 que estão dentro de um elemento com classe .primeiro, não importa o nível. Filho direto: .primeira > h1 → seleciona somente o h1 que é filho direto de .primeira. Adjacente (soma): .primeira h1 + h1 → seleciona o h1 que vem logo depois de outro h1 dentro de .primeira.</li>
+        
+            <h3>Explique o funcionamento das pseudo-classes: first-child, last-child, nth-child, nth-of-type</h3>
+            <li>:first-child → seleciona o primeiro filho de um elemento pai. :last-child → seleciona o último filho de um elemento pai.:nth-child(n) → seleciona o filho de número n. Ex: li:nth-child(2) pega o 2º item da lista. :nth-of-type(n) → parecido, mas leva em conta o tipo de elemento. Ex: p:nth-of-type(2) pega o segundo parágrafo, mesmo que não seja o 2º filho geral.</li>
+       
+            <h3>Explique as diferenças entre display inline e display block, inclusive as propriedades que podem ser aplicadas a um que não se aplicam ao outro.</h3>
+            <li>Inline: elementos ficam na mesma linha e ocupam só o espaço do conteúdo.Não aceitam width e height.Ex: span, a, strong. Block: elementos ocupam 100% da largura disponível, começando sempre em uma nova linha. Aceitam width, height, margin, padding. Ex: div, p, h1 a h6.</li>
+
+            <h3>Quais elementos são por padrão display inline e quais são display block?</h3>
+            <li>Inline por padrão: a, span, strong, em, img (meio especial). Block por padrão: div, p, h1...h6, section, header.</li>
+           
+            <h3>Explique o serventia das propriedades margin, padding e border, bem como TODAS as opções possíveis de shorthand (1 valor, 2 valores, 3 valores e 4 valores), os sufixos: block, inline, top, bottom, left e right.</h3>
+            <li>Margin: espaço externo do elemento. Padding: espaço interno entre o conteúdo e a borda. Border: a borda em volta do elemento. Shorthand (atalhos): 1 valor: margin: 10px; → aplica em todos os lados. 2 valores: margin: 10px 20px; → 10px em cima/baixo, 20px nos lados. 3 valores: margin: 10px 20px 30px; → cima, lados, baixo. 4 valores: margin: 10px 20px 30px 40px; → cima, direita, baixo, esquerda. Sufixos: block: eixo vertical → margin-block, padding-block. inline: eixo horizontal → margin-inline, padding-inline. top, bottom, left, right: aplicam em lados específicos.</li>
+        
+            <h3>Mostre a utilização da propriedade box-sizing: border-box</h3>
+            <li>Por padrão, o tamanho (width e height) considera só o conteúdo. Com box-sizing: border-box, o tamanho passa a incluir também o padding e a border. Isso evita “quebrar” o layout quando adicionamos espaçamentos.</li>
+            
+            <h4>Exemplo:</h4>
+            <img src="Captura de tela 2025-08-24 105500.png" alt="Exemplo">
+        </ul>
+       </div>
+   
+    <div>
+         <a href="#titulo-principal"> Voltar para o inicio</a>
+
+     </div>
+    </section>
+   </main>
+  </body>
+</html>
